@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Official Shapers LLC | Affiliate Marketing & E-commerce</title>
+<meta name="description" content="Official Shapers LLC is a U.S. company working in affiliate marketing and e-commerce. Company details, what we do and how to reach us.">
+<meta name="theme-color" content="#F4F5F0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F4F5F0'/%3E%3Crect x='8' y='28' width='28' height='28' fill='%23EDB52E'/%3E%3Ccircle cx='38' cy='24' r='16' fill='%231E6B4F'/%3E%3Cpath d='M30 56h28L44 32z' fill='%239CC3E6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --chalk: #F4F5F0;
+    --ink: #0F2A21;
+    --forest: #1E6B4F;
+    --wheat: #EDB52E;
+    --sky: #9CC3E6;
+    --line: #CDD3C8;
+    --soft: #45574F;
+    --display: "Gabarito", "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+    --text: "Newsreader", Georgia, "Times New Roman", serif;
+    --wrap: 1120px;
+    --gutter: clamp(20px, 5vw, 48px);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--chalk);
+    color: var(--ink);
+    font-family: var(--text);
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+  h1, h2, h3, p, ul, ol, dl, dd { margin: 0; }
+  ul, ol { padding: 0; list-style: none; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--forest); outline-offset: 3px; border-radius: 2px; }
+
+  .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); }
+  .band { padding: clamp(64px, 9vw, 120px) 0; }
+  .band[id], .legal article[id] { scroll-margin-top: 88px; }
+
+  h1, h2, h3 { font-family: var(--display); letter-spacing: -0.02em; }
+  h1 { font-size: clamp(2.7rem, 7vw, 5.25rem); font-weight: 800; line-height: 0.98; }
+  h2 { font-size: clamp(1.9rem, 3.8vw, 2.9rem); font-weight: 700; line-height: 1.08; }
+  h3 { font-size: 1.4rem; font-weight: 700; line-height: 1.2; }
+
+  .skip {
+    position: absolute; left: 12px; top: -60px;
+    background: var(--ink); color: var(--chalk);
+    font-family: var(--display); padding: 10px 16px; z-index: 20;
+  }
+  .skip:focus { top: 12px; }
+
+  /* Header */
+  .top {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(244, 245, 240, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .top .wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px 32px; flex-wrap: wrap;
+    padding-top: 14px; padding-bottom: 14px;
+  }
+  .brand {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-family: var(--display); font-weight: 800; font-size: 1.25rem;
+    letter-spacing: -0.02em; text-decoration: none;
+  }
+  .brand svg { width: 30px; height: 30px; flex: none; }
+  .brand small { font-weight: 500; font-size: 0.8em; color: var(--soft); }
+  .menu { display: flex; gap: 4px 26px; flex-wrap: wrap; font-family: var(--display); font-weight: 500; font-size: 1rem; }
+  .menu a { text-decoration: none; padding: 6px 0; border-bottom: 2px solid transparent; }
+  .menu a:hover { border-bottom-color: var(--wheat); }
+
+  /* Hero */
+  .hero { padding: clamp(48px, 8vw, 104px) 0 clamp(56px, 8vw, 96px); }
+  .hero .wrap {
+    display: grid; grid-template-columns: 1.15fr 0.85fr;
+    gap: clamp(24px, 5vw, 72px); align-items: center;
+  }
+  .hero p.lead { font-size: clamp(1.15rem, 1.7vw, 1.35rem); line-height: 1.5; max-width: 34em; margin-top: 28px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+  .btn {
+    display: inline-block; font-family: var(--display); font-weight: 600; font-size: 1.05rem;
+    text-decoration: none; padding: 14px 24px; border: 2px solid var(--ink); border-radius: 6px;
+  }
+  .btn.solid { background: var(--ink); color: var(--chalk); }
+  .btn.solid:hover { background: var(--forest); border-color: var(--forest); }
+  .btn.plain:hover { background: #E6E9E0; }
+  .hero .where { margin-top: 28px; color: var(--soft); font-size: 1rem; }
+
+  .art { width: 100%; max-width: 460px; justify-self: end; }
+  .art svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .art .shape { mix-blend-mode: multiply; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+    .art .sq  { animation: from-left 1s cubic-bezier(.2,.75,.2,1) both; }
+    .art .ci  { animation: from-top 1s cubic-bezier(.2,.75,.2,1) .12s both; }
+    .art .tr  { animation: from-right 1s cubic-bezier(.2,.75,.2,1) .24s both; }
+    @keyframes from-left  { from { transform: translate(-90px, 40px); opacity: 0; } }
+    @keyframes from-top   { from { transform: translate(30px, -110px); opacity: 0; } }
+    @keyframes from-right { from { transform: translate(110px, 50px); opacity: 0; } }
+  }
+
+  /* Three areas */
+  .areas { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .areas ul { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .areas li {
+    display: grid; grid-template-columns: 28px 1fr; gap: 4px 14px; align-items: start;
+    padding: 28px 28px 28px 0;
+  }
+  .areas li + li { padding-left: 28px; border-left: 1px solid var(--line); }
+  .areas svg { width: 28px; height: 28px; margin-top: 2px; }
+  .areas strong { font-family: var(--display); font-weight: 700; font-size: 1.15rem; display: block; }
+  .areas span { grid-column: 2; color: var(--soft); font-size: 1rem; line-height: 1.45; }
+
+  /* About */
+  .about .wrap { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(24px, 6vw, 88px); }
+  .about p { max-width: 36em; }
+  .about p + p { margin-top: 1.1em; }
+  .about a, .faq a, .legal a { text-decoration-color: var(--wheat); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+  .about a { font-family: var(--display); font-weight: 600; }
+
+  /* Services */
+  .services { background: #E9ECE4; }
+  .services .intro { max-width: 34em; margin-top: 16px; color: var(--soft); }
+  .services .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(28px, 4vw, 56px); margin-top: 56px; }
+  .services article { border-top: 3px solid var(--ink); padding-top: 28px; display: flex; flex-direction: column; }
+  .services article svg { width: 52px; height: 52px; margin-bottom: 22px; }
+  .services article p { margin-top: 10px; }
+  .services article ul { margin: 20px 0 26px; }
+  .services article li { padding: 10px 0; border-top: 1px solid var(--line); font-size: 1.02rem; line-height: 1.4; }
+  .services article a {
+    margin-top: auto; font-family: var(--display); font-weight: 600;
+    text-decoration-color: var(--wheat); text-decoration-thickness: 3px; text-underline-offset: 4px;
+  }
+  .services .note { margin-top: 56px; max-width: 46em; font-size: 0.98rem; color: var(--soft); }
+
+  /* Steps */
+  .steps ol { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(28px, 4vw, 56px); margin-top: 48px; counter-reset: step; }
+  .steps li { counter-increment: step; }
+  .steps li::before {
+    content: counter(step);
+    font-family: var(--display); font-weight: 800; font-size: 3.25rem; line-height: 1;
+    color: var(--forest); display: block; margin-bottom: 14px;
+  }
+  .steps li p { margin-top: 8px; }
+
+  /* Company */
+  .company { background: var(--ink); color: var(--chalk); }
+  .company .wrap { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(24px, 6vw, 88px); }
+  .company .intro { margin-top: 16px; color: #C9D6CE; max-width: 24em; }
+  .company dl > div {
+    display: grid; grid-template-columns: 11em 1fr; gap: 6px 24px;
+    padding: 16px 0; border-top: 1px solid rgba(244, 245, 240, 0.2);
+  }
+  .company dl > div:last-child { border-bottom: 1px solid rgba(244, 245, 240, 0.2); }
+  .company dt { font-family: var(--display); font-weight: 500; color: var(--sky); font-size: 1rem; }
+  .company dd { overflow-wrap: anywhere; }
+  .company :focus-visible { outline-color: var(--wheat); }
+
+  /* FAQ */
+  .faq .wrap { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(24px, 6vw, 88px); }
+  .faq details { border-top: 1px solid var(--line); }
+  .faq details:last-child { border-bottom: 1px solid var(--line); }
+  .faq summary {
+    cursor: pointer; list-style: none; padding: 20px 44px 20px 0; position: relative;
+    font-family: var(--display); font-weight: 600; font-size: 1.25rem; line-height: 1.25;
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after {
+    content: "+"; position: absolute; right: 4px; top: 14px;
+    font-size: 1.8rem; font-weight: 500; color: var(--forest);
+  }
+  .faq details[open] summary::after { content: "\2212"; }
+  .faq details p { padding: 0 0 24px; max-width: 36em; }
+
+  /* Contact */
+  .contact { border-top: 1px solid var(--line); }
+  .contact p.intro { max-width: 32em; margin-top: 18px; }
+  .contact .ways { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px clamp(28px, 5vw, 72px); margin-top: 48px; }
+  .contact .ways div { border-top: 3px solid var(--ink); padding-top: 20px; }
+  .contact .ways span { display: block; font-family: var(--display); font-weight: 500; color: var(--soft); font-size: 1rem; }
+  .contact .ways a {
+    display: inline-block; margin-top: 6px; overflow-wrap: anywhere;
+    font-family: var(--display); font-weight: 700; font-size: clamp(1.35rem, 3vw, 2.1rem); line-height: 1.2;
+    text-decoration-color: var(--wheat); text-decoration-thickness: 4px; text-underline-offset: 6px;
+  }
+
+  /* Footer and legal */
+  footer { background: #E9ECE4; padding: 48px 0 40px; font-size: 1rem; }
+  footer .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; }
+  footer .row + .row { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--soft); }
+  footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; font-family: var(--display); font-weight: 500; }
+  footer .tag { color: var(--soft); }
+
+  .legal { padding: clamp(56px, 7vw, 88px) 0; border-top: 1px solid var(--line); font-size: 1rem; line-height: 1.6; }
+  .legal article { max-width: 44em; }
+  .legal article + article { margin-top: 56px; }
+  .legal h2 { font-size: 1.6rem; }
+  .legal h3 { font-size: 1.1rem; margin-top: 22px; letter-spacing: -0.01em; }
+  .legal p { margin-top: 8px; color: #2B3F37; }
+
+  @media (max-width: 860px) {
+    .hero .wrap, .about .wrap, .company .wrap, .faq .wrap { grid-template-columns: 1fr; }
+    .art { justify-self: start; max-width: 320px; }
+    .areas ul, .services .cols, .steps ol, .contact .ways { grid-template-columns: 1fr; }
+    .areas li, .areas li + li { padding: 20px 0; border-left: 0; }
+    .areas li + li { border-top: 1px solid var(--line); }
+    .services .cols, .steps ol { gap: 40px; }
+    .company dl > div { grid-template-columns: 1fr; }
+    .menu { gap: 2px 20px; font-size: 0.95rem; }
+    .band[id], .legal article[id] { scroll-margin-top: 120px; }
+  }
+</style>
+</head>
+<body id="top">
+
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Official Shapers LLC, back to top">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="4" y="28" width="30" height="30" fill="#EDB52E"/>
+        <circle cx="38" cy="22" r="18" fill="#1E6B4F"/>
+        <path d="M28 58h32L44 30z" fill="#9CC3E6"/>
+      </svg>
+      <span>Official Shapers <small>LLC</small></span>
+    </a>
+    <nav class="menu" aria-label="Main">
+      <a href="#about">About us</a>
+      <a href="#services">What we do</a>
+      <a href="#company">Our company</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="content">
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Shaping how products reach people.</h1>
+        <p class="lead">Official Shapers is a U.S. company working in affiliate marketing and e-commerce. We promote products we believe in, run online stores, and keep checkout simple and secure.</p>
+        <div class="actions">
+          <a class="btn solid" href="#contact">Get in touch</a>
+          <a class="btn plain" href="#services">See what we do</a>
+        </div>
+        <p class="where">Registered in Wyoming. Working with partners worldwide.</p>
+      </div>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 480 460">
+          <rect class="shape sq" x="30" y="210" width="220" height="220" fill="#EDB52E"/>
+          <circle class="shape ci" cx="290" cy="160" r="140" fill="#1E6B4F"/>
+          <path class="shape tr" d="M210 430h250L335 215z" fill="#9CC3E6"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" aria-label="Our three areas">
+    <div class="wrap">
+      <ul>
+        <li>
+          <svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#1E6B4F"/></svg>
+          <strong>Affiliate marketing</strong>
+          <span>Introducing audiences to products through honest recommendations.</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 28 28" aria-hidden="true"><rect x="2" y="2" width="24" height="24" fill="#EDB52E"/></svg>
+          <strong>E-commerce</strong>
+          <span>Online stores built and run on Shopify.</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 2l13 24H1z" fill="#9CC3E6"/></svg>
+          <strong>Payments</strong>
+          <span>Checkout through established, regulated processors.</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band about" id="about">
+    <div class="wrap">
+      <h2>A small company that says what it does.</h2>
+      <div>
+        <p>Official Shapers LLC is an independent digital business. We earn revenue in two ways: commissions when someone buys a product we recommended, and sales from the online stores we operate.</p>
+        <p>We keep both in plain view. When a link is an affiliate link, we say so. When a store is ours, our name is on it.</p>
+        <p><a href="#company">See our company details</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band services" id="services">
+    <div class="wrap">
+      <h2>What we do</h2>
+      <p class="intro">Three areas of work that fit together: finding the buyer, running the store, and taking the payment.</p>
+
+      <div class="cols">
+        <article>
+          <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="25" fill="#1E6B4F"/></svg>
+          <h3>Affiliate marketing</h3>
+          <p>We promote other companies' products to people likely to want them, and earn a commission on the sales that follow.</p>
+          <ul>
+            <li>Campaigns on paid social and search</li>
+            <li>Content and creative made for each offer</li>
+            <li>Clear disclosure on every affiliate link</li>
+          </ul>
+          <a href="#contact">Talk about a partnership</a>
+        </article>
+
+        <article>
+          <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="2" y="2" width="48" height="48" fill="#EDB52E"/></svg>
+          <h3>E-commerce and Shopify</h3>
+          <p>We build and operate online stores, from the first product page to the follow-up after an order ships.</p>
+          <ul>
+            <li>Store setup and design on Shopify</li>
+            <li>Product pages, catalog and store policies</li>
+            <li>Customer support by email</li>
+          </ul>
+          <a href="#contact">Talk about a store</a>
+        </article>
+
+        <article>
+          <svg viewBox="0 0 52 52" aria-hidden="true"><path d="M26 3l25 46H1z" fill="#9CC3E6"/></svg>
+          <h3>Payments and checkout</h3>
+          <p>Our stores take payment only through established processors, so card details never pass through our own systems.</p>
+          <ul>
+            <li>Checkout through providers such as Shopify Payments and Stripe</li>
+            <li>Prices, shipping and refund terms stated up front</li>
+            <li>Billing names customers recognize on their statement</li>
+          </ul>
+          <a href="#contact">Ask about payments</a>
+        </article>
+      </div>
+
+      <p class="note">Official Shapers LLC is an independent company. It is not affiliated with, endorsed by, or a representative of Shopify, Stripe, or any other platform named on this site. All trademarks belong to their respective owners.</p>
+    </div>
+  </section>
+
+  <section class="band steps" aria-labelledby="steps-title">
+    <div class="wrap">
+      <h2 id="steps-title">How we work</h2>
+      <ol>
+        <li>
+          <h3>Understand the product</h3>
+          <p>We start with what is being sold, who it helps, and what a buyer needs to know before deciding.</p>
+        </li>
+        <li>
+          <h3>Build the route</h3>
+          <p>We choose the channel, write the message, and set up the store or the link that takes people there.</p>
+        </li>
+        <li>
+          <h3>Measure and adjust</h3>
+          <p>We track what actually sells, keep what works, and drop what doesn't.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band company" id="company">
+    <div class="wrap">
+      <div>
+        <h2>Company information</h2>
+        <p class="intro">The registration details behind the name, for partners, platforms and customers who want to check who we are.</p>
+      </div>
+      <dl>
+        <div><dt>Legal name</dt><dd>OFFICIALSHAPERS LLC</dd></div>
+        <div><dt>Trade name</dt><dd>Official Shapers</dd></div>
+        <div><dt>Entity type</dt><dd>Limited Liability Company</dd></div>
+        <div><dt>Formed in</dt><dd>Wyoming, United States</dd></div>
+        <div><dt>EIN</dt><dd>36-5134780</dd></div>
+        <div><dt>Address</dt><dd>5830 E 2nd St, Ste 7000 #23195<br>Casper, WY 82609, USA</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:support@officialshapers.com">support@officialshapers.com</a></dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+17542505050">+1 (754) 250-5050</a></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <h2 id="faq-title">Common questions</h2>
+      <div>
+        <details>
+          <summary>How does affiliate marketing work?</summary>
+          <p>We recommend products sold by other companies. If you buy through one of our links, the seller pays us a commission. The price you pay stays the same.</p>
+        </details>
+        <details>
+          <summary>Does Official Shapers represent Shopify or Stripe?</summary>
+          <p>No. We use their services as a customer, like many online businesses. We are not their partner, agent or reseller.</p>
+        </details>
+        <details>
+          <summary>Can I buy or pay on this website?</summary>
+          <p>No. This site only presents the company. It has no checkout and does not collect payment details. Purchases happen on each store's own website or on the seller's.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band contact" id="contact">
+    <div class="wrap">
+      <h2>Let's talk</h2>
+      <p class="intro">Partnership proposals, questions about an order from one of our stores, or anything about the company. Write or call us.</p>
+      <div class="ways">
+        <div><span>Email</span><a href="mailto:support@officialshapers.com">support@officialshapers.com</a></div>
+        <div><span>Phone</span><a href="tel:+17542505050">+1 (754) 250-5050</a></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <a class="brand" href="#top" aria-label="Official Shapers LLC, back to top">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <rect x="4" y="28" width="30" height="30" fill="#EDB52E"/>
+          <circle cx="38" cy="22" r="18" fill="#1E6B4F"/>
+          <path d="M28 58h32L44 30z" fill="#9CC3E6"/>
+        </svg>
+        <span>Official Shapers <small>LLC</small></span>
+      </a>
+      <span class="tag">Shaping how products reach people.</span>
+      <a href="#top">Back to top</a>
+    </div>
+    <div class="row">
+      <span>&copy; 2026 OFFICIALSHAPERS LLC. All rights reserved.</span>
+      <nav aria-label="Legal">
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms of use</a>
+        <a href="#disclosure">Disclosure</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<section class="legal" aria-label="Legal information">
+  <div class="wrap">
+
+    <article id="privacy">
+      <h2>Privacy policy</h2>
+      <p>This policy explains what happens to information when you visit this website or contact Official Shapers LLC.</p>
+      <h3>What this site collects</h3>
+      <p>This site has no forms, accounts or checkout, and it does not set advertising or analytics cookies. Our hosting provider may keep standard technical logs, such as IP address, browser type and time of visit, to keep the site secure and working.</p>
+      <h3>When you contact us</h3>
+      <p>If you write or call, we use your name, contact details and message only to answer you and to keep a record of the conversation. We do not sell personal information or share it for advertising.</p>
+      <h3>Other websites</h3>
+      <p>Stores we operate and third-party sites we link to have their own privacy policies, which apply when you visit them.</p>
+      <h3>Your choices</h3>
+      <p>You can ask us what information we hold about you, or ask us to correct or delete it, using the contact details in the <a href="#contact">contact section</a>.</p>
+    </article>
+
+    <article id="terms">
+      <h2>Terms of use</h2>
+      <p>By using this website you agree to these terms.</p>
+      <h3>Purpose of the site</h3>
+      <p>This site presents Official Shapers LLC and its activities. It does not sell products or services and it is not an offer or a contract.</p>
+      <h3>Content</h3>
+      <p>The text and design of this site belong to Official Shapers LLC unless stated otherwise. Information is provided as is and may change without notice. We work to keep it accurate but do not guarantee that it is complete or current.</p>
+      <h3>Links</h3>
+      <p>We are not responsible for the content or practices of third-party websites this site links to.</p>
+      <h3>Governing law</h3>
+      <p>These terms are governed by the laws of the State of Wyoming, United States.</p>
+    </article>
+
+    <article id="disclosure">
+      <h2>Disclosure</h2>
+      <h3>Affiliate relationships</h3>
+      <p>Official Shapers LLC takes part in affiliate programs. When we recommend a product and you buy it through our link, we may receive a commission from the seller at no extra cost to you.</p>
+      <h3>Independence</h3>
+      <p>We are an independent company. Mentions of Shopify, Stripe or any other platform describe services we use and do not mean a partnership, sponsorship or endorsement. All trademarks belong to their respective owners.</p>
+      <h3>No guarantees</h3>
+      <p>Nothing on this site is financial, legal or professional advice, and nothing here promises a particular result from any product or service.</p>
+    </article>
+
+  </div>
+</section>
+
+</body>
+</html>
